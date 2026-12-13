@@ -26,13 +26,6 @@ Zay Shop is an online shopping platform built with Python and Django. It provide
 - Shopping cart management
 - Responsive web interface
 
-## Project Structure
-
-- `product_module`: Product management and product APIs
-- `cart_module`: Shopping cart functionality
-- `home_module`: Homepage functionality
-- `contact_module`: Contact functionality
-
 ## Installation
 
 1. Clone the repository:
